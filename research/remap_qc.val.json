@@ -1,0 +1,11 @@
+{
+  "total_hdf5_keys": 2156608,
+  "keys_in_speaker_ids": 2155945,
+  "keys_excluded": 663,
+  "keys_excluded_in_index": 663,
+  "keys_relabeled": 0,
+  "speakers_before": 18,
+  "speakers_after": 18,
+  "total_samples_index": 2156608,
+  "index_aligns_to_hdf5": true
+}

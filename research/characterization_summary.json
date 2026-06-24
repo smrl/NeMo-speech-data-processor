@@ -1,0 +1,206 @@
+{
+  "total_flagged_units": 250,
+  "unique_librivox_projects": 134,
+  "hypothesis_counts": {
+    "intro_outro_boilerplate": 2,
+    "collab_multireader": 237,
+    "false_positive_candidate": 10,
+    "voice_variation_or_quality": 1
+  },
+  "project_type_counts": {
+    "solo": 13,
+    "collaborative": 237
+  },
+  "sep_bins": {
+    "0.95+": 2,
+    "0.90-0.95": 7,
+    "0.85-0.90": 25,
+    "0.80-0.85": 29,
+    "<0.80": 187
+  },
+  "top_collab_hubs": [
+    {
+      "project_id": "8651",
+      "flagged_units": 14,
+      "title": "Imaginary Conversations (Dramatic Reading)"
+    },
+    {
+      "project_id": "6137",
+      "flagged_units": 14,
+      "title": "Faust II"
+    },
+    {
+      "project_id": "11721",
+      "flagged_units": 10,
+      "title": "Dialogues of the Dead"
+    },
+    {
+      "project_id": "6695",
+      "flagged_units": 10,
+      "title": "Seats of The Mighty"
+    },
+    {
+      "project_id": "13946",
+      "flagged_units": 8,
+      "title": "Lucian's Dialogues Volume 1: The Dialogues of the "
+    },
+    {
+      "project_id": "6759",
+      "flagged_units": 8,
+      "title": "Agnes Grey (Dramatic Reading)"
+    },
+    {
+      "project_id": "6140",
+      "flagged_units": 6,
+      "title": "Ghost Breaker (Dramatic Reading)"
+    },
+    {
+      "project_id": "5164",
+      "flagged_units": 5,
+      "title": "Piano and Song"
+    }
+  ],
+  "top_by_sep": [
+    {
+      "unit": "2827_3586",
+      "sep": 0.988,
+      "title": "Spirit of Christmas (version 2)",
+      "readers": 1,
+      "type": "solo"
+    },
+    {
+      "unit": "8445_8651",
+      "sep": 0.973,
+      "title": "Imaginary Conversations (Dramatic Readin",
+      "readers": 31,
+      "type": "collaborative"
+    },
+    {
+      "unit": "7848_6137",
+      "sep": 0.948,
+      "title": "Faust II",
+      "readers": 33,
+      "type": "collaborative"
+    },
+    {
+      "unit": "92_3550",
+      "sep": 0.934,
+      "title": "Black Beauty (version 2)",
+      "readers": 1,
+      "type": "solo"
+    },
+    {
+      "unit": "10179_11721",
+      "sep": 0.923,
+      "title": "Dialogues of the Dead",
+      "readers": 17,
+      "type": "collaborative"
+    },
+    {
+      "unit": "9023_8651",
+      "sep": 0.921,
+      "title": "Imaginary Conversations (Dramatic Readin",
+      "readers": 31,
+      "type": "collaborative"
+    },
+    {
+      "unit": "10289_11536",
+      "sep": 0.915,
+      "title": "Bible (KJV) 18: Job (version 3)",
+      "readers": 1,
+      "type": "solo"
+    },
+    {
+      "unit": "4731_5718",
+      "sep": 0.905,
+      "title": "Spell of the Yukon and Other Verses",
+      "readers": 1,
+      "type": "solo"
+    },
+    {
+      "unit": "13278_13946",
+      "sep": 0.9,
+      "title": "Lucian's Dialogues Volume 1: The Dialogu",
+      "readers": 14,
+      "type": "collaborative"
+    },
+    {
+      "unit": "7879_10961",
+      "sep": 0.895,
+      "title": "Principles of Geology",
+      "readers": 26,
+      "type": "collaborative"
+    },
+    {
+      "unit": "6548_6695",
+      "sep": 0.894,
+      "title": "Seats of The Mighty",
+      "readers": 21,
+      "type": "collaborative"
+    },
+    {
+      "unit": "7026_8651",
+      "sep": 0.894,
+      "title": "Imaginary Conversations (Dramatic Readin",
+      "readers": 31,
+      "type": "collaborative"
+    },
+    {
+      "unit": "9115_8647",
+      "sep": 0.894,
+      "title": "Essays and Dialogues",
+      "readers": 14,
+      "type": "collaborative"
+    },
+    {
+      "unit": "8369_7469",
+      "sep": 0.893,
+      "title": "Works of Edgar Allan Poe, Raven Edition,",
+      "readers": 19,
+      "type": "collaborative"
+    },
+    {
+      "unit": "10445_8651",
+      "sep": 0.893,
+      "title": "Imaginary Conversations (Dramatic Readin",
+      "readers": 31,
+      "type": "collaborative"
+    },
+    {
+      "unit": "7464_6759",
+      "sep": 0.891,
+      "title": "Agnes Grey (Dramatic Reading)",
+      "readers": 18,
+      "type": "collaborative"
+    },
+    {
+      "unit": "11139_11189",
+      "sep": 0.886,
+      "title": "Lotus Buds",
+      "readers": 10,
+      "type": "collaborative"
+    },
+    {
+      "unit": "7799_6137",
+      "sep": 0.884,
+      "title": "Faust II",
+      "readers": 33,
+      "type": "collaborative"
+    },
+    {
+      "unit": "10289_10302",
+      "sep": 0.884,
+      "title": "Clarissa Harlowe, or the History of a Yo",
+      "readers": 11,
+      "type": "collaborative"
+    },
+    {
+      "unit": "10789_11906",
+      "sep": 0.884,
+      "title": "World's Best Poetry, Volume 1: Home and ",
+      "readers": 5,
+      "type": "collaborative"
+    }
+  ],
+  "calibration_examples": 64
+}

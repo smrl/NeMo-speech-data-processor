@@ -1,0 +1,193 @@
+{
+  "total_books": 6975,
+  "solo_books": 3552,
+  "collaborative_books": 3417,
+  "unresolved_books": 6,
+  "collab_books_in_embedding_flagset": 121,
+  "collab_books_missed_by_embeddings": 3296,
+  "collab_clips_missed_by_embeddings": 4258689,
+  "total_clips": 10849407,
+  "pct_collab_clips_missed": 39.253,
+  "missed_books_sample": [
+    {
+      "book_id": "4705",
+      "title": "Life of Jesus Critically Examined",
+      "n_readers": 2,
+      "n_clips": 13050
+    },
+    {
+      "book_id": "12044",
+      "title": "Mysteries of London Vol. III",
+      "n_readers": 25,
+      "n_clips": 11548
+    },
+    {
+      "book_id": "10682",
+      "title": "Mysteries of London Vol. II",
+      "n_readers": 27,
+      "n_clips": 10335
+    },
+    {
+      "book_id": "10190",
+      "title": "\u00c8mile",
+      "n_readers": 3,
+      "n_clips": 9444
+    },
+    {
+      "book_id": "2797",
+      "title": "Armadale",
+      "n_readers": 20,
+      "n_clips": 9200
+    },
+    {
+      "book_id": "8658",
+      "title": "Montcalm and Wolfe",
+      "n_readers": 2,
+      "n_clips": 9168
+    },
+    {
+      "book_id": "13385",
+      "title": "Daisy Chain, or Aspirations",
+      "n_readers": 7,
+      "n_clips": 8654
+    },
+    {
+      "book_id": "3849",
+      "title": "Camilla",
+      "n_readers": 16,
+      "n_clips": 8611
+    },
+    {
+      "book_id": "11939",
+      "title": "Household Tales",
+      "n_readers": 40,
+      "n_clips": 8048
+    },
+    {
+      "book_id": "2120",
+      "title": "Eustace Diamonds",
+      "n_readers": 20,
+      "n_clips": 8044
+    },
+    {
+      "book_id": "3440",
+      "title": "Prime Minister",
+      "n_readers": 10,
+      "n_clips": 7808
+    },
+    {
+      "book_id": "10754",
+      "title": "Paved With Gold",
+      "n_readers": 3,
+      "n_clips": 7773
+    },
+    {
+      "book_id": "3834",
+      "title": "Marcella",
+      "n_readers": 12,
+      "n_clips": 7651
+    },
+    {
+      "book_id": "10647",
+      "title": "Tragic Muse",
+      "n_readers": 6,
+      "n_clips": 7455
+    },
+    {
+      "book_id": "2386",
+      "title": "Lorna Doone, a Romance of Exmoor",
+      "n_readers": 11,
+      "n_clips": 7442
+    },
+    {
+      "book_id": "10121",
+      "title": "Life Of Abraham Lincoln",
+      "n_readers": 2,
+      "n_clips": 7398
+    },
+    {
+      "book_id": "10166",
+      "title": "Melmoth The Wanderer",
+      "n_readers": 12,
+      "n_clips": 7369
+    },
+    {
+      "book_id": "1729",
+      "title": "Cecilia: Memoirs of an Heiress",
+      "n_readers": 25,
+      "n_clips": 7336
+    },
+    {
+      "book_id": "8480",
+      "title": "Rise and Fall of the Confederate Government, Volum",
+      "n_readers": 14,
+      "n_clips": 7253
+    },
+    {
+      "book_id": "7430",
+      "title": "History of Prostitution",
+      "n_readers": 26,
+      "n_clips": 7192
+    },
+    {
+      "book_id": "11368",
+      "title": "It Is Never Too Late to Mend",
+      "n_readers": 15,
+      "n_clips": 7136
+    },
+    {
+      "book_id": "13660",
+      "title": "Gilbert Keith Chesterton",
+      "n_readers": 8,
+      "n_clips": 7132
+    },
+    {
+      "book_id": "4851",
+      "title": "Morning and Evening: Daily Readings",
+      "n_readers": 26,
+      "n_clips": 6829
+    },
+    {
+      "book_id": "4351",
+      "title": "Deerslayer - The First Warpath",
+      "n_readers": 2,
+      "n_clips": 6768
+    },
+    {
+      "book_id": "2641",
+      "title": "Scottish Chiefs",
+      "n_readers": 15,
+      "n_clips": 6602
+    },
+    {
+      "book_id": "9483",
+      "title": "Enquire Within Upon Everything",
+      "n_readers": 16,
+      "n_clips": 6540
+    },
+    {
+      "book_id": "6880",
+      "title": "Queechy",
+      "n_readers": 2,
+      "n_clips": 6517
+    },
+    {
+      "book_id": "5640",
+      "title": "Book of Mormon",
+      "n_readers": 13,
+      "n_clips": 6491
+    },
+    {
+      "book_id": "2828",
+      "title": "Varieties of Religious Experience",
+      "n_readers": 2,
+      "n_clips": 6434
+    },
+    {
+      "book_id": "12446",
+      "title": "Heavenly Twins",
+      "n_readers": 15,
+      "n_clips": 6413
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "keys_total": 4593004,
+  "keys_single_reader": 4545233,
+  "keys_multi_reader": 47764,
+  "keys_section_unmatched": 7,
+  "keys_book_uncached": 0,
+  "chapters": 65637,
+  "pct_single_reader": 98.96,
+  "pct_multi_reader": 1.04,
+  "pct_unmatched": 0.0,
+  "output": "research/librivox_reader_map.json"
+}

@@ -1,0 +1,29 @@
+# Large generated artifacts — regenerate locally (see REMEDIATION.md / scripts)
+
+# LibriVox API cache (~7k project JSON files)
+librivox_cache/
+librivox_cache.zip
+
+# Full per-clip reader map (~1.5 GB)
+librivox_reader_map.json
+
+# Sidecar copies and cleaned outputs (multi-GB; source: gs://hifitts-2-hdf5/)
+data/
+
+# Per-clip reconciliation tables
+remap_reconciliation.*.csv
+
+# Exclusion lists derived from full sidecars
+excluded_clips.*.jsonl
+excluded_keys.*.json
+
+# Chapter extracts and audio examples
+collab_chapters.jsonl
+flagged_chapters.jsonl
+problem_examples/
+
+# Bundled cache archives
+librivox-analysis.zip
+
+# Unrelated / bundled eval assets
+wills_question/
